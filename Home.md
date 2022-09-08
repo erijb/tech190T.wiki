@@ -1,5 +1,6 @@
-Journal 3 Virtual Reality by Erika Boone 9/15/22 
-Iberdrola.com/innovation/virtual-reality
+Journal 3 9/15/22:
+Virtual Reality by Erika Boone
+https://www.iberdrola.com/innovation/virtual-reality#:~:text=Virtual%20Reality%20(VR)%20is%20a,Virtual%20Reality%20headset%20or%20helmet.
  Virtual Reality (VR) is defined as a “computer generated environment with scenes and objects that appear to be real, making the user feel they are immersed ibn their surroundings.” VR is used in more than just video games, it can even be used to learn how to preform heart surgery. Other ways VR is being used today include medicine, culture, education, and architecture. VR isn’t anything new it dates to the mid-1950s. VR is one of the technologies with the highest projected potential for growth. 
 However, it needs to be improved to avoid solid objects appearing as though they are being passed through, also known as clipping. As well as motion sickness, which causes the user to feel dizzy. 
 
