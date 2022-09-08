@@ -1,4 +1,4 @@
-Tech 190 Journal 1: 
+Tech 190 Journal 2: 
 The Development of Stardew Valley by Erika Boone
 
 Stardew Valley is a part of the cozy, farming-sim genre. You take over the empty farm of your late grandfather in hopes to completely transform it. You befriend the townsfolk, possibly even fall in love and start a family. Its features are those that are seen in many other farming sims except, this game was produced by one person; 28-year-old Eric Barone aka ConcernedApe. 
