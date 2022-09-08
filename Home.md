@@ -10,4 +10,8 @@ Barone graduated from the University of Washington-Tacoma in 2011 with a compute
 While it was no easy thing for him, he kept at it and his hard work paid off and continues to. I think it would be amazing to work for an indie dev company one day or possibly even create my own. I’m excited to learn how to use Unity this semester and learn more about the game industry. I want to put the hard work in and see where it takes me in this field.
 
 
+Learned in unity:
+
+what problems:
+
 
