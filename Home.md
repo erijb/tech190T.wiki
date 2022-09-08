@@ -1,5 +1,7 @@
 Journal 3 9/15/22:
 Virtual Reality by Erika Boone
+
+
 https://www.iberdrola.com/innovation/virtual-reality#:~:text=Virtual%20Reality%20(VR)%20is%20a,Virtual%20Reality%20headset%20or%20helmet.
  
 
