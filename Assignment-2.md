@@ -1,0 +1,1 @@
+My game will be made for pc gaming. Due to the screen real estate of most PC monitors, it will make for a better viewing and playing experience. I have utilized some free assets from the unity store to bring my game to life. Some of these assets include a college girl who will be the 
