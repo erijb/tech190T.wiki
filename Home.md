@@ -1,3 +1,22 @@
+Journal 4 9/22/22
+What I learned from "GTC Sept 2022 Keynote with NVIDIA CEO Jensen Huang"
+- RacerX is running on one single GPU
+- Omniverse is an enterprise platform
+- a visual effects pipeline can use 5 to 7 tools
+- DNEG is an award-winning visual effects and animation studio
+- omniverse connects 3d worlds
+- DPU is a chip
+- RAPIDS is their open-source suite of SDKs that accelerate data science and date engineering
+
+What I've learned with Unity:
+- package manager lets you know if there is an error
+- logic is what makes the game function (script,code)
+- c sharp is used inside unity
+- knowing how to program can make making video games easier
+
+Problems I've encountered:
+- Trying to make the object move
+---------------------------------------------------------
 Journal 3 9/15/22:
 Virtual Reality by Erika Boone
 
